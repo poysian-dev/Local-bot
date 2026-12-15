@@ -1,0 +1,8 @@
+{
+  "host": "play.example.com",
+  "port": 25565,
+  "username": "AFK_Bot",
+  "auth": "offline",
+  "version": "1.21.11",
+  "loginPassword": ""
+}

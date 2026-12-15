@@ -1,0 +1,17 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "1.0.0",
+  "description": "บอต AFK มายคราฟ Java (Mineflayer) พร้อมหน้าจอ Termux สวยๆ กาแล็กซี่หลุมดำ เมนู และหน้าสถานะ",
+  "main": "afk-bot.js",
+  "bin": { "mc-afk-bot": "afk-bot.js" },
+  "scripts": {
+    "start": "node afk-bot.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "mineflayer": "^4.35.0",
+    "prismarine-nbt": "^2.8.0"
+  },
+  "keywords": ["minecraft", "afk", "bot", "mineflayer", "termux"],
+  "license": "MIT"
+}
